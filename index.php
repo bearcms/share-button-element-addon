@@ -24,6 +24,9 @@ $app->bearCMS->addons
                 })
                 ->addDictionary('bg', function () use ($context) {
                     return include $context->dir . '/locales/bg.php';
+                })
+                ->addDictionary('ro', function () use ($context) {
+                    return include $context->dir . '/locales/ro.php';
                 });
 
             $type = new \BearCMS\Internal\ElementType('shareButton', 'bearcms-share-button-element', $context->dir . '/components/shareButtonElement.php');
